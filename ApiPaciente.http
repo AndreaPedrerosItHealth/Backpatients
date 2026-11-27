@@ -1,0 +1,6 @@
+@ApiPaciente_HostAddress = http://localhost:5095
+
+GET {{ApiPaciente_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

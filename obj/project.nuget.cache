@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "nr03L7xki04=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Andrea Pedreros\\Desktop\\PruebaJunior\\Back\\ApiPaciente\\ApiPaciente.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Andrea Pedreros\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.15\\microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
+    "C:\\Users\\Andrea Pedreros\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}
